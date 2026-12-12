@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 406" width="900" height="406">
+<style>
+  text{font-family:'JetBrains Mono','Fira Code','SF Mono',Consolas,'DejaVu Sans Mono','Courier New',monospace;font-size:13px;white-space:pre;fill:#cfd6e4}
+  .ln{fill:#3a4150;font-size:12px}
+  .cm{fill:#6b7280;font-style:italic} .st{fill:#ffd60a} .kw{fill:#ff2a6d}
+  .fn{fill:#22c3ff} .ky{fill:#22c3ff} .pu{fill:#8b93a7}
+  .bar{font-size:11px;fill:#6b7280}
+  .cur{animation:c 1s steps(1) infinite} @keyframes c{50%{opacity:0}}
+  .hl{animation:h 9s linear infinite} @keyframes h{from{transform:translateY(0)}to{transform:translateY(342px)}}
+</style>
+<defs>
+<clipPath id="l0"><rect x="50" y="44" width="0" height="19"><animate attributeName="width" from="0" to="230" begin="0.30s" dur="0.23s" fill="freeze"/></rect></clipPath>
+<clipPath id="l1"><rect x="50" y="63" width="0" height="19"><animate attributeName="width" from="0" to="176" begin="0.75s" dur="0.18s" fill="freeze"/></rect></clipPath>
+<clipPath id="l2"><rect x="50" y="82" width="0" height="19"><animate attributeName="width" from="0" to="449" begin="1.20s" dur="0.46s" fill="freeze"/></rect></clipPath>
+<clipPath id="l3"><rect x="50" y="101" width="0" height="19"><animate attributeName="width" from="0" to="464" begin="1.65s" dur="0.47s" fill="freeze"/></rect></clipPath>
+<clipPath id="l4"><rect x="50" y="120" width="0" height="19"><animate attributeName="width" from="0" to="12" begin="2.10s" dur="0.12s" fill="freeze"/></rect></clipPath>
+<clipPath id="l5"><rect x="50" y="139" width="0" height="19"><animate attributeName="width" from="0" to="105" begin="2.55s" dur="0.12s" fill="freeze"/></rect></clipPath>
+<clipPath id="l6"><rect x="50" y="158" width="0" height="19"><animate attributeName="width" from="0" to="566" begin="3.00s" dur="0.58s" fill="freeze"/></rect></clipPath>
+<clipPath id="l7"><rect x="50" y="177" width="0" height="19"><animate attributeName="width" from="0" to="402" begin="3.45s" dur="0.41s" fill="freeze"/></rect></clipPath>
+<clipPath id="l8"><rect x="50" y="196" width="0" height="19"><animate attributeName="width" from="0" to="246" begin="3.90s" dur="0.25s" fill="freeze"/></rect></clipPath>
+<clipPath id="l9"><rect x="50" y="215" width="0" height="19"><animate attributeName="width" from="0" to="527" begin="4.35s" dur="0.54s" fill="freeze"/></rect></clipPath>
+<clipPath id="l10"><rect x="50" y="234" width="0" height="19"><animate attributeName="width" from="0" to="378" begin="4.80s" dur="0.38s" fill="freeze"/></rect></clipPath>
+<clipPath id="l11"><rect x="50" y="253" width="0" height="19"><animate attributeName="width" from="0" to="293" begin="5.25s" dur="0.30s" fill="freeze"/></rect></clipPath>
+<clipPath id="l12"><rect x="50" y="272" width="0" height="19"><animate attributeName="width" from="0" to="43" begin="5.70s" dur="0.12s" fill="freeze"/></rect></clipPath>
+<clipPath id="l13"><rect x="50" y="291" width="0" height="19"><animate attributeName="width" from="0" to="12" begin="6.15s" dur="0.12s" fill="freeze"/></rect></clipPath>
+<clipPath id="l14"><rect x="50" y="310" width="0" height="19"><animate attributeName="width" from="0" to="472" begin="6.60s" dur="0.48s" fill="freeze"/></rect></clipPath>
+<clipPath id="l15"><rect x="50" y="329" width="0" height="19"><animate attributeName="width" from="0" to="12" begin="7.05s" dur="0.12s" fill="freeze"/></rect></clipPath>
+<clipPath id="l16"><rect x="50" y="348" width="0" height="19"><animate attributeName="width" from="0" to="199" begin="7.50s" dur="0.20s" fill="freeze"/></rect></clipPath>
+<clipPath id="l17"><rect x="50" y="367" width="0" height="19"><animate attributeName="width" from="0" to="495" begin="7.95s" dur="0.50s" fill="freeze"/></rect></clipPath>
+</defs>
+<rect width="900" height="406" rx="8" fill="#07080c" stroke="#1b1f2a"/>
+<rect x="0" y="0" width="900" height="30" rx="8" fill="#0d0f15"/><rect x="0" y="22" width="900" height="8" fill="#0d0f15"/>
+<circle cx="18" cy="15" r="5" fill="#ff2b2b" opacity=".85"/>
+<circle cx="34" cy="15" r="5" fill="#ffd60a" opacity=".85"/>
+<circle cx="50" cy="15" r="5" fill="#22c3ff" opacity=".85"/>
+<text class="bar" x="76" y="19">stack.py</text>
+<text class="bar" x="886" y="19" text-anchor="end"><tspan fill="#ff2b2b" class="cur">●</tspan> running · python 3.12</text>
+<rect class="hl" x="1" y="44" width="898" height="19" fill="#22c3ff" opacity=".05"/>
+<text class="ln" x="38" y="58" text-anchor="end">1</text>
+<g clip-path="url(#l0)"><text x="52" y="58" xml:space="preserve"><tspan class="cm"># stack.py — perfil carregado</tspan></text></g>
+<text class="ln" x="38" y="77" text-anchor="end">2</text>
+<g clip-path="url(#l1)"><text x="52" y="77" xml:space="preserve"><tspan class="kw">class</tspan> <tspan class="fn">Engineer</tspan><tspan class="pu">(</tspan>Human<tspan class="pu">)</tspan><tspan class="pu">:</tspan></text></g>
+<text class="ln" x="38" y="96" text-anchor="end">3</text>
+<g clip-path="url(#l2)"><text x="52" y="96" xml:space="preserve">    role <tspan class="pu">=</tspan> <tspan class="pu">[</tspan><tspan class="st">"AI Engineer"</tspan><tspan class="pu">,</tspan> <tspan class="st">"Python Full Stack Developer"</tspan><tspan class="pu">]</tspan></text></g>
+<text class="ln" x="38" y="115" text-anchor="end">4</text>
+<g clip-path="url(#l3)"><text x="52" y="115" xml:space="preserve">    base <tspan class="pu">=</tspan> <tspan class="pu">[</tspan><tspan class="st">"Engenharia de Dados"</tspan><tspan class="pu">,</tspan> <tspan class="st">"Business Intelligence"</tspan><tspan class="pu">]</tspan></text></g>
+<text class="ln" x="38" y="134" text-anchor="end">5</text>
+<g clip-path="url(#l4)"><text x="52" y="134" xml:space="preserve"></text></g>
+<text class="ln" x="38" y="153" text-anchor="end">6</text>
+<g clip-path="url(#l5)"><text x="52" y="153" xml:space="preserve">    stack <tspan class="pu">=</tspan> <tspan class="pu">{</tspan></text></g>
+<text class="ln" x="38" y="172" text-anchor="end">7</text>
+<g clip-path="url(#l6)"><text x="52" y="172" xml:space="preserve">        <tspan class="ky">"core"</tspan><tspan class="pu">:</tspan>    <tspan class="pu">[</tspan><tspan class="st">"Python"</tspan><tspan class="pu">,</tspan> <tspan class="st">"SQL Server"</tspan><tspan class="pu">,</tspan> <tspan class="st">"JavaScript"</tspan><tspan class="pu">,</tspan> <tspan class="st">"TypeScript"</tspan><tspan class="pu">]</tspan><tspan class="pu">,</tspan></text></g>
+<text class="ln" x="38" y="191" text-anchor="end">8</text>
+<g clip-path="url(#l7)"><text x="52" y="191" xml:space="preserve">        <tspan class="ky">"web"</tspan><tspan class="pu">:</tspan>     <tspan class="pu">[</tspan><tspan class="st">"Angular"</tspan><tspan class="pu">,</tspan> <tspan class="st">"FastAPI"</tspan><tspan class="pu">,</tspan> <tspan class="st">"Flask"</tspan><tspan class="pu">]</tspan><tspan class="pu">,</tspan></text></g>
+<text class="ln" x="38" y="210" text-anchor="end">9</text>
+<g clip-path="url(#l8)"><text x="52" y="210" xml:space="preserve">        <tspan class="ky">"desktop"</tspan><tspan class="pu">:</tspan> <tspan class="pu">[</tspan><tspan class="st">"PySide6"</tspan><tspan class="pu">]</tspan><tspan class="pu">,</tspan></text></g>
+<text class="ln" x="38" y="229" text-anchor="end">10</text>
+<g clip-path="url(#l9)"><text x="52" y="229" xml:space="preserve">        <tspan class="ky">"data"</tspan><tspan class="pu">:</tspan>    <tspan class="pu">[</tspan><tspan class="st">"Pandas"</tspan><tspan class="pu">,</tspan> <tspan class="st">"PySpark"</tspan><tspan class="pu">,</tspan> <tspan class="st">"Databricks"</tspan><tspan class="pu">,</tspan> <tspan class="st">"Power BI"</tspan><tspan class="pu">]</tspan><tspan class="pu">,</tspan></text></g>
+<text class="ln" x="38" y="248" text-anchor="end">11</text>
+<g clip-path="url(#l10)"><text x="52" y="248" xml:space="preserve">        <tspan class="ky">"ai"</tspan><tspan class="pu">:</tspan>      <tspan class="pu">[</tspan><tspan class="st">"LLMs"</tspan><tspan class="pu">,</tspan> <tspan class="st">"RAG"</tspan><tspan class="pu">,</tspan> <tspan class="st">"AI Agents"</tspan><tspan class="pu">]</tspan><tspan class="pu">,</tspan></text></g>
+<text class="ln" x="38" y="267" text-anchor="end">12</text>
+<g clip-path="url(#l11)"><text x="52" y="267" xml:space="preserve">        <tspan class="ky">"tools"</tspan><tspan class="pu">:</tspan>   <tspan class="pu">[</tspan><tspan class="st">"Git"</tspan><tspan class="pu">,</tspan> <tspan class="st">"GitHub"</tspan><tspan class="pu">]</tspan><tspan class="pu">,</tspan></text></g>
+<text class="ln" x="38" y="286" text-anchor="end">13</text>
+<g clip-path="url(#l12)"><text x="52" y="286" xml:space="preserve">    <tspan class="pu">}</tspan></text></g>
+<text class="ln" x="38" y="305" text-anchor="end">14</text>
+<g clip-path="url(#l13)"><text x="52" y="305" xml:space="preserve"></text></g>
+<text class="ln" x="38" y="324" text-anchor="end">15</text>
+<g clip-path="url(#l14)"><text x="52" y="324" xml:space="preserve">    projects <tspan class="pu">=</tspan> <tspan class="pu">[</tspan><tspan class="st">"Bits"</tspan><tspan class="pu">,</tspan> <tspan class="st">"Prisma"</tspan><tspan class="pu">,</tspan> <tspan class="st">"automações corporativas"</tspan><tspan class="pu">]</tspan></text></g>
+<text class="ln" x="38" y="343" text-anchor="end">16</text>
+<g clip-path="url(#l15)"><text x="52" y="343" xml:space="preserve"></text></g>
+<text class="ln" x="38" y="362" text-anchor="end">17</text>
+<g clip-path="url(#l16)"><text x="52" y="362" xml:space="preserve">    <tspan class="kw">def</tspan> <tspan class="fn">now</tspan><tspan class="pu">(</tspan><tspan class="kw">self</tspan><tspan class="pu">)</tspan> <tspan class="pu">-</tspan><tspan class="pu">&gt;</tspan> <tspan class="kw">str</tspan><tspan class="pu">:</tspan></text></g>
+<text class="ln" x="38" y="381" text-anchor="end">18</text>
+<g clip-path="url(#l17)"><text x="52" y="381" xml:space="preserve">        <tspan class="kw">return</tspan> <tspan class="st">"construindo agentes de IA e pipelines de dados"</tspan></text></g>
+<rect x="547" y="369" width="8" height="15" fill="#22c3ff" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.01;.5;.51" dur="1s" begin="8.40s" repeatCount="indefinite"/></rect>
+</svg>
