@@ -51,8 +51,6 @@ $ whoami
 
 | `módulo` | `descrição` | `stack` |
 |---|---|---|
-| **Bits** | Projeto de IA em desenvolvimento | `Python` `LLMs` `AI Agents` |
-| **Prisma** | Projeto de IA em desenvolvimento | `Python` `RAG` `FastAPI` |
 | **[rag-semantic-assistant](https://github.com/Ronildoc095/rag-semantic-assistant)** | RAG completo com busca semântica (FAISS), embeddings, LLM e tracking no MLflow | `Python` `RAG` `LLMs` |
 | **[pipeline-azure-databricks](https://github.com/Ronildoc095/pipeline-azure-databricks)** | Pipeline de dados no Azure com Databricks | `PySpark` `Databricks` |
 | **[disease-prediction-ml](https://github.com/Ronildoc095/disease-prediction-ml)** | Ciclo completo de Machine Learning, da coleta ao deploy | `Python` `Pandas` |

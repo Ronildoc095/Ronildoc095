@@ -23,7 +23,7 @@
 <clipPath id="l11"><rect x="50" y="253" width="0" height="19"><animate attributeName="width" from="0" to="293" begin="5.25s" dur="0.30s" fill="freeze"/></rect></clipPath>
 <clipPath id="l12"><rect x="50" y="272" width="0" height="19"><animate attributeName="width" from="0" to="43" begin="5.70s" dur="0.12s" fill="freeze"/></rect></clipPath>
 <clipPath id="l13"><rect x="50" y="291" width="0" height="19"><animate attributeName="width" from="0" to="12" begin="6.15s" dur="0.12s" fill="freeze"/></rect></clipPath>
-<clipPath id="l14"><rect x="50" y="310" width="0" height="19"><animate attributeName="width" from="0" to="472" begin="6.60s" dur="0.48s" fill="freeze"/></rect></clipPath>
+<clipPath id="l14"><rect x="50" y="310" width="0" height="19"><animate attributeName="width" from="0" to="659" begin="6.60s" dur="0.67s" fill="freeze"/></rect></clipPath>
 <clipPath id="l15"><rect x="50" y="329" width="0" height="19"><animate attributeName="width" from="0" to="12" begin="7.05s" dur="0.12s" fill="freeze"/></rect></clipPath>
 <clipPath id="l16"><rect x="50" y="348" width="0" height="19"><animate attributeName="width" from="0" to="199" begin="7.50s" dur="0.20s" fill="freeze"/></rect></clipPath>
 <clipPath id="l17"><rect x="50" y="367" width="0" height="19"><animate attributeName="width" from="0" to="495" begin="7.95s" dur="0.50s" fill="freeze"/></rect></clipPath>
@@ -65,7 +65,7 @@
 <text class="ln" x="38" y="305" text-anchor="end">14</text>
 <g clip-path="url(#l13)"><text x="52" y="305" xml:space="preserve"></text></g>
 <text class="ln" x="38" y="324" text-anchor="end">15</text>
-<g clip-path="url(#l14)"><text x="52" y="324" xml:space="preserve">    projects <tspan class="pu">=</tspan> <tspan class="pu">[</tspan><tspan class="st">"Bits"</tspan><tspan class="pu">,</tspan> <tspan class="st">"Prisma"</tspan><tspan class="pu">,</tspan> <tspan class="st">"automações corporativas"</tspan><tspan class="pu">]</tspan></text></g>
+<g clip-path="url(#l14)"><text x="52" y="324" xml:space="preserve">    projects <tspan class="pu">=</tspan> <tspan class="pu">[</tspan><tspan class="st">"rag-semantic-assistant"</tspan><tspan class="pu">,</tspan> <tspan class="st">"pipeline-azure-databricks"</tspan><tspan class="pu">,</tspan> <tspan class="st">"automações"</tspan><tspan class="pu">]</tspan></text></g>
 <text class="ln" x="38" y="343" text-anchor="end">16</text>
 <g clip-path="url(#l15)"><text x="52" y="343" xml:space="preserve"></text></g>
 <text class="ln" x="38" y="362" text-anchor="end">17</text>
